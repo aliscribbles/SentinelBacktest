@@ -1,0 +1,38 @@
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──────────────────────────
+.venv/
+venv/
+env/
+
+# ── IDE / Editor ─────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS Files ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Project: Data (downloaded via yfinance) ──────
+data/*.csv
+
+# ── Project: Trained Models ──────────────────────
+models/*.joblib
+
+# ── Project: Run Outputs ─────────────────────────
+output/*/
+
+# ── Misc ─────────────────────────────────────────
+test_results.txt
+*.log
+.pytest_cache/
