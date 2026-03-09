@@ -1,0 +1,40 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\aliab\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\aliab\OneDrive\Desktop\Python Projects\Backtesting Engine
+collecting ... collected 32 items
+
+tests/test_engine.py::TestEvents::test_market_event PASSED               [  3%]
+tests/test_engine.py::TestEvents::test_signal_event PASSED               [  6%]
+tests/test_engine.py::TestEvents::test_signal_event_default_strength PASSED [  9%]
+tests/test_engine.py::TestEvents::test_order_event PASSED                [ 12%]
+tests/test_engine.py::TestEvents::test_fill_event PASSED                 [ 15%]
+tests/test_engine.py::TestDataHandler::test_csv_load_and_bars PASSED     [ 18%]
+tests/test_engine.py::TestDataHandler::test_sequential_bar_serving PASSED [ 21%]
+tests/test_engine.py::TestDataHandler::test_market_event_emitted PASSED  [ 25%]
+tests/test_engine.py::TestDataHandler::test_end_of_data PASSED           [ 28%]
+tests/test_engine.py::TestDataHandler::test_no_lookahead_bias PASSED     [ 31%]
+tests/test_engine.py::TestFeatures::test_volatility_calculation PASSED   [ 34%]
+tests/test_engine.py::TestFeatures::test_rsi_range PASSED                [ 37%]
+tests/test_engine.py::TestFeatures::test_ema PASSED                      [ 40%]
+tests/test_engine.py::TestFeatures::test_bollinger_bands_ordering PASSED [ 43%]
+tests/test_engine.py::TestFeatures::test_compute_features_columns PASSED [ 46%]
+tests/test_engine.py::TestFeatures::test_feature_consistency PASSED      [ 50%]
+tests/test_engine.py::TestTripleBarrier::test_volatility PASSED          [ 53%]
+tests/test_engine.py::TestTripleBarrier::test_barrier_labels_exist PASSED [ 56%]
+tests/test_engine.py::TestTripleBarrier::test_unfinished_barriers_dropped PASSED [ 59%]
+tests/test_engine.py::TestExecution::test_slippage_formula PASSED        [ 62%]
+tests/test_engine.py::TestExecution::test_slippage_direction PASSED      [ 65%]
+tests/test_engine.py::TestExecution::test_zero_liquidity_slippage PASSED [ 68%]
+tests/test_engine.py::TestPortfolio::test_initial_state PASSED           [ 71%]
+tests/test_engine.py::TestPortfolio::test_fill_updates_state PASSED      [ 75%]
+tests/test_engine.py::TestPortfolio::test_sell_fill PASSED               [ 78%]
+tests/test_engine.py::TestPortfolio::test_round_trip_float_precision PASSED [ 81%]
+tests/test_engine.py::TestPerformance::test_sharpe_ratio PASSED          [ 84%]
+tests/test_engine.py::TestPerformance::test_sortino_ratio PASSED         [ 87%]
+tests/test_engine.py::TestPerformance::test_max_drawdown PASSED          [ 90%]
+tests/test_engine.py::TestPerformance::test_max_drawdown_known PASSED    [ 93%]
+tests/test_engine.py::TestPerformance::test_metrics_dict PASSED          [ 96%]
+tests/test_engine.py::TestIntegration::test_full_event_loop PASSED       [100%]
+
+============================= 32 passed in 12.59s =============================

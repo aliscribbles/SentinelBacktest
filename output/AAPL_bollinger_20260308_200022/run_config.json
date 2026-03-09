@@ -1,0 +1,16 @@
+{
+  "symbol": "AAPL",
+  "strategy": "bollinger",
+  "data_file": "data\\AAPL.csv",
+  "data_rows": 2810,
+  "date_range": [
+    "2015-01-02",
+    "2026-03-06"
+  ],
+  "initial_capital": 100000.0,
+  "use_meta_model": true,
+  "meta_threshold": 0.52,
+  "commission_type": "per_share",
+  "commission_value": 0.005,
+  "timestamp": "20260308_200022"
+}
